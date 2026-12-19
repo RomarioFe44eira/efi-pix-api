@@ -74,7 +74,7 @@ public sealed class EfiPixClientTests
     private static EfiPixClient CreateClient(FakeEfiHandler handler) =>
         new(
             new HttpClient(handler) { BaseAddress = new Uri("https://pix-h.api.efipay.com.br") },
-            Options.Create(new EfiPixOptions
+            Microsoft.Extensions.Options.Options.Create(new EfiPixOptions
             {
                 ClientId = "client-id-de-teste",
                 ClientSecret = "client-secret-de-teste",
