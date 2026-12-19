@@ -1,0 +1,9 @@
+bin/
+obj/
+.env
+*.p12
+*.pem
+*.pfx
+.vs/
+.idea/
+TestResults/
